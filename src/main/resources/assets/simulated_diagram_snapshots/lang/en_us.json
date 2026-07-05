@@ -16,11 +16,11 @@
   "simulated_diagram_snapshots.style.normal": "Normal",
   "simulated_diagram_snapshots.resolution": "Resolution:",
   "simulated_diagram_snapshots.resolution.pixelated": "Fixed 256x192",
-  "simulated_diagram_snapshots.resolution.block_x4": "Block x4",
-  "simulated_diagram_snapshots.resolution.block_x8": "Block x8",
-  "simulated_diagram_snapshots.resolution.block_x16": "Block x16",
-  "simulated_diagram_snapshots.resolution.block_x32": "Block x32",
-  "simulated_diagram_snapshots.resolution.block_x64": "Block x64",
+  "simulated_diagram_snapshots.resolution.block_x4": "4 px/block",
+  "simulated_diagram_snapshots.resolution.block_x8": "8 px/block",
+  "simulated_diagram_snapshots.resolution.block_x16": "16 px/block",
+  "simulated_diagram_snapshots.resolution.block_x32": "32 px/block",
+  "simulated_diagram_snapshots.resolution.block_x64": "64 px/block",
   "simulated_diagram_snapshots.large_export_warning.prefix": "[%s]:",
   "simulated_diagram_snapshots.large_export_warning": "Large diagram snapshot warning:\n resolution %s x %s will use ~%s MB of GPU/CPU memory and may crash the game. Click Save again within 5 seconds to confirm."
 }
