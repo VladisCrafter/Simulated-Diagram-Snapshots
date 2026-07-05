@@ -21,6 +21,7 @@ import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.toasts.SystemToast;
 import net.minecraft.network.chat.ClickEvent;
+import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 import org.joml.*;
 
@@ -39,6 +40,9 @@ public class SnapshotExportPipeline {
     private static final float MIN_ORTHO_HALF_EXTENT = 2.0f;
 
     private static final SystemToast.SystemToastId TOAST_ID = new SystemToast.SystemToastId(5000L);
+
+    private static final Component prefix = Component.translatable("simulated_diagram_snapshots.large_export_warning.prefix",
+                    SimulatedDiagramSnapshots.NAME).withStyle(ChatFormatting.YELLOW, ChatFormatting.BOLD);
 
     private AdvancedFbo exportFbo;
     private AdvancedFbo exportOutlineFbo;
@@ -139,8 +143,10 @@ public class SnapshotExportPipeline {
                 .withStyle(ChatFormatting.UNDERLINE)
                 .withStyle(s -> s.withClickEvent(
                     new ClickEvent(ClickEvent.Action.OPEN_FILE, file.getAbsolutePath())));
-            mc.player.sendSystemMessage(
-                Component.translatable("simulated_diagram_snapshots.exported_chat", clickable));
+            mc.player.sendSystemMessage(Component.empty()
+                    .append(prefix)
+                    .append(CommonComponents.SPACE)
+                    .append(Component.translatable("simulated_diagram_snapshots.exported_chat", clickable)));
         }
     }
 
@@ -304,14 +310,16 @@ public class SnapshotExportPipeline {
 
     private void warnLargeExport(final long estimatedMB, final int w, final int h) {
         final Minecraft mc = Minecraft.getInstance();
-        final Component title = Component.translatable("simulated_diagram_snapshots.large_export_warning.title");
-        final Component detail = Component.translatable(
-            "simulated_diagram_snapshots.large_export_warning.detail",
+        final Component warning = Component.translatable(
+                "simulated_diagram_snapshots.large_export_warning",
             String.format(Locale.ROOT, "%,d", w),
             String.format(Locale.ROOT, "%,d", h),
             estimatedMB);
         if (mc.player != null) {
-            mc.gui.getChat().addMessage(title.copy().append("\n").append(detail));
+            mc.gui.getChat().addMessage(Component.empty()
+                    .append(prefix.copy())
+                    .append(CommonComponents.SPACE)
+                    .append(warning.copy()));
         }
     }
 

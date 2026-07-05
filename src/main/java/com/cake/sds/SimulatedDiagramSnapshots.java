@@ -11,6 +11,7 @@ import org.slf4j.Logger;
 public class SimulatedDiagramSnapshots {
 
     public static final String MODID = "simulated_diagram_snapshots";
+    public static final String NAME = "Simulated Diagram Snapshots";
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public SimulatedDiagramSnapshots(IEventBus modEventBus, ModContainer modContainer) {
