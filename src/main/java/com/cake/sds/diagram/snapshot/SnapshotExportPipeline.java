@@ -42,7 +42,7 @@ public class SnapshotExportPipeline {
     private static final SystemToast.SystemToastId TOAST_ID = new SystemToast.SystemToastId(5000L);
 
     private static final Component prefix = Component.translatable("simulated_diagram_snapshots.large_export_warning.prefix",
-                    SimulatedDiagramSnapshots.NAME).withStyle(ChatFormatting.YELLOW, ChatFormatting.BOLD);
+                    SimulatedDiagramSnapshots.NAME).withStyle(ChatFormatting.BOLD);
 
     private AdvancedFbo exportFbo;
     private AdvancedFbo exportOutlineFbo;
@@ -144,7 +144,7 @@ public class SnapshotExportPipeline {
                 .withStyle(s -> s.withClickEvent(
                     new ClickEvent(ClickEvent.Action.OPEN_FILE, file.getAbsolutePath())));
             mc.player.sendSystemMessage(Component.empty()
-                    .append(prefix)
+                    .append(prefix.copy().withStyle(ChatFormatting.YELLOW))
                     .append(CommonComponents.SPACE)
                     .append(Component.translatable("simulated_diagram_snapshots.exported_chat", clickable)));
         }
@@ -317,7 +317,7 @@ public class SnapshotExportPipeline {
             estimatedMB);
         if (mc.player != null) {
             mc.gui.getChat().addMessage(Component.empty()
-                    .append(prefix.copy())
+                    .append(prefix.copy().withStyle(ChatFormatting.RED))
                     .append(CommonComponents.SPACE)
                     .append(warning.copy()));
         }
