@@ -1,6 +1,7 @@
 package com.cake.sds.diagram.snapshot;
 
 import com.cake.sds.SimulatedDiagramSnapshots;
+import com.cake.sds.config.SDSConfigs;
 import com.cake.sds.diagram.CameraMode;
 import com.cake.sds.diagram.SnapshotResolution;
 import com.cake.sds.diagram.SnapshotStyle;
@@ -62,6 +63,8 @@ public class SnapshotExportPipeline {
 
     public void export(final SubLevel subLevel, final ClientSubLevel clientSubLevel, final DiagramScreen screen,
                        final SnapshotSettings settings, final float configYaw, final float configPitch) {
+        boolean showToast = SDSConfigs.client.showExportToast.get();
+
         final Minecraft mc = Minecraft.getInstance();
 
         final BoundingBox3dc framingBounds = computeChainBounds(clientSubLevel);
@@ -129,10 +132,12 @@ public class SnapshotExportPipeline {
             }
         });
 
-        mc.getToasts().addToast(SystemToast.multiline(mc,
-            TOAST_ID,
-            Component.translatable("simulated_diagram_snapshots.exported_diagram"),
-            Component.translatable("simulated_diagram_snapshots.saved_as", file.getName())));
+        if (showToast) {
+            mc.getToasts().addToast(SystemToast.multiline(mc,
+                    TOAST_ID,
+                    Component.translatable("simulated_diagram_snapshots.exported_diagram"),
+                    Component.translatable("simulated_diagram_snapshots.saved_as", file.getName())));
+        }
 
         if (mc.player != null) {
             final Component clickable = Component.literal(file.getName())
