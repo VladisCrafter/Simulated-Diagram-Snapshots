@@ -1,6 +1,6 @@
 {
-  "simulated_diagram_snapshots.save_snapshot": "Save Diagram Snapshot",
-  "simulated_diagram_snapshots.configure_snapshot": "Configure Diagram Snapshot",
+  "simulated_diagram_snapshots.save_snapshot": "Save diagram snapshot",
+  "simulated_diagram_snapshots.configure_snapshot": "Configure diagram snapshot",
   "simulated_diagram_snapshots.exported_diagram": "Exported diagram snapshot",
   "simulated_diagram_snapshots.saved_as": "Saved to screenshots/diagrams/%s",
   "simulated_diagram_snapshots.exported_chat": "Exported diagram snapshot: %s",
