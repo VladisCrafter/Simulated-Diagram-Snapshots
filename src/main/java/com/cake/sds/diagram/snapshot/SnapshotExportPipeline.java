@@ -41,7 +41,7 @@ public class SnapshotExportPipeline {
 
     private static final SystemToast.SystemToastId TOAST_ID = new SystemToast.SystemToastId(5000L);
 
-    private static final Component prefix = Component.translatable("simulated_diagram_snapshots.large_export_warning.prefix",
+    private static final Component prefix = Component.translatable("simulated_diagram_snapshots.message_prefix",
                     SimulatedDiagramSnapshots.NAME).withStyle(ChatFormatting.BOLD);
 
     private AdvancedFbo exportFbo;
