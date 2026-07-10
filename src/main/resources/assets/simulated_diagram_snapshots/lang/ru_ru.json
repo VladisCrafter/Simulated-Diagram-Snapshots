@@ -21,6 +21,6 @@
   "simulated_diagram_snapshots.resolution.block_x16": "16 пикселей/блок",
   "simulated_diagram_snapshots.resolution.block_x32": "32 пикселя/блок",
   "simulated_diagram_snapshots.resolution.block_x64": "64 пикселя/блок",
-  "simulated_diagram_snapshots.large_export_warning.prefix": "[%s]:",
-  "simulated_diagram_snapshots.large_export_warning": "Сохранение снимка проекции штуковины в таком разрешении (%s×%s) займёт около %s Мбайт памяти центрального/графического процессора и может привести к сбою игры. Повторно кликните «Сделать снимок проекции» в течение 5 секунд, чтобы подтвердить действие."
+  "simulated_diagram_snapshots.large_export_warning": "Сохранение снимка проекции штуковины в таком разрешении (%s×%s) займёт около %s Мбайт памяти центрального/графического процессора и может привести к сбою игры. Повторно кликните «Сделать снимок проекции» в течение 5 секунд, чтобы подтвердить действие.",
+  "simulated_diagram_snapshots.message_prefix": "[%s]:"
 }
