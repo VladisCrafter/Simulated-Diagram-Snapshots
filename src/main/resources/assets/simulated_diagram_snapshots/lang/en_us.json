@@ -22,5 +22,5 @@
   "simulated_diagram_snapshots.resolution.block_x32": "32 px/block",
   "simulated_diagram_snapshots.resolution.block_x64": "64 px/block",
   "simulated_diagram_snapshots.large_export_warning.prefix": "[%s]:",
-  "simulated_diagram_snapshots.large_export_warning": "Large diagram snapshot warning:\n resolution %s x %s will use ~%s MB of GPU/CPU memory and may crash the game. Click Save again within 5 seconds to confirm."
+  "simulated_diagram_snapshots.large_export_warning": "Warning!\nResolution %sx%s will use roughly ~%s MB of GPU memory and may crash the game. Click save within 5 seconds to confirm."
 }
