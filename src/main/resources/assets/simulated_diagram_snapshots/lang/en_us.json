@@ -1,9 +1,9 @@
 {
   "simulated_diagram_snapshots.save_snapshot": "Save Diagram Snapshot",
   "simulated_diagram_snapshots.configure_snapshot": "Configure Diagram Snapshot",
-  "simulated_diagram_snapshots.exported_diagram": "Exported Diagram Snapshot",
+  "simulated_diagram_snapshots.exported_diagram": "Exported diagram snapshot",
   "simulated_diagram_snapshots.saved_as": "Saved to screenshots/diagrams/%s",
-  "simulated_diagram_snapshots.exported_chat": "Exported Diagram Snapshot: %s",
+  "simulated_diagram_snapshots.exported_chat": "Exported diagram snapshot: %s",
   "simulated_diagram_snapshots.diagram_options": "Diagram Options",
   "simulated_diagram_snapshots.camera": "Camera:",
   "simulated_diagram_snapshots.camera.normal": "Normal",
@@ -21,6 +21,6 @@
   "simulated_diagram_snapshots.resolution.block_x16": "16 px/block",
   "simulated_diagram_snapshots.resolution.block_x32": "32 px/block",
   "simulated_diagram_snapshots.resolution.block_x64": "64 px/block",
-  "simulated_diagram_snapshots.large_export_warning.prefix": "[%s]:",
-  "simulated_diagram_snapshots.large_export_warning": "Warning!\nResolution %sx%s will use roughly ~%s MB of GPU memory and may crash the game. Click save within 5 seconds to confirm."
+  "simulated_diagram_snapshots.large_export_warning.prefix": "[Simulated Diagram Snapshots]:",
+  "simulated_diagram_snapshots.large_export_warning": "Warning! Resolution %sx%s will use roughly ~%s MB of GPU memory and may crash the game. Click save within 5 seconds to confirm."
 }
